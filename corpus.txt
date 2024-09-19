@@ -1,0 +1,3 @@
+vector databases speed up retrieval
+langchain helps glue llms to tools
+rag reduces hallucinations when citing sources
